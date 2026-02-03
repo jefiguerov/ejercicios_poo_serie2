@@ -1,0 +1,15 @@
+/Users/juanestebanfigueroa/Desktop/Trimestre 2/Programmation orientée objet II/poo estudio/serie_2_exer/exercis/Exercice_4/bin/Debug/net9.0/Exercice_4
+/Users/juanestebanfigueroa/Desktop/Trimestre 2/Programmation orientée objet II/poo estudio/serie_2_exer/exercis/Exercice_4/bin/Debug/net9.0/Exercice_4.deps.json
+/Users/juanestebanfigueroa/Desktop/Trimestre 2/Programmation orientée objet II/poo estudio/serie_2_exer/exercis/Exercice_4/bin/Debug/net9.0/Exercice_4.runtimeconfig.json
+/Users/juanestebanfigueroa/Desktop/Trimestre 2/Programmation orientée objet II/poo estudio/serie_2_exer/exercis/Exercice_4/bin/Debug/net9.0/Exercice_4.dll
+/Users/juanestebanfigueroa/Desktop/Trimestre 2/Programmation orientée objet II/poo estudio/serie_2_exer/exercis/Exercice_4/bin/Debug/net9.0/Exercice_4.pdb
+/Users/juanestebanfigueroa/Desktop/Trimestre 2/Programmation orientée objet II/poo estudio/serie_2_exer/exercis/Exercice_4/obj/Debug/net9.0/Exercice_4.GeneratedMSBuildEditorConfig.editorconfig
+/Users/juanestebanfigueroa/Desktop/Trimestre 2/Programmation orientée objet II/poo estudio/serie_2_exer/exercis/Exercice_4/obj/Debug/net9.0/Exercice_4.AssemblyInfoInputs.cache
+/Users/juanestebanfigueroa/Desktop/Trimestre 2/Programmation orientée objet II/poo estudio/serie_2_exer/exercis/Exercice_4/obj/Debug/net9.0/Exercice_4.AssemblyInfo.cs
+/Users/juanestebanfigueroa/Desktop/Trimestre 2/Programmation orientée objet II/poo estudio/serie_2_exer/exercis/Exercice_4/obj/Debug/net9.0/Exercice_4.csproj.CoreCompileInputs.cache
+/Users/juanestebanfigueroa/Desktop/Trimestre 2/Programmation orientée objet II/poo estudio/serie_2_exer/exercis/Exercice_4/obj/Debug/net9.0/Exercice_4.sourcelink.json
+/Users/juanestebanfigueroa/Desktop/Trimestre 2/Programmation orientée objet II/poo estudio/serie_2_exer/exercis/Exercice_4/obj/Debug/net9.0/Exercice_4.dll
+/Users/juanestebanfigueroa/Desktop/Trimestre 2/Programmation orientée objet II/poo estudio/serie_2_exer/exercis/Exercice_4/obj/Debug/net9.0/refint/Exercice_4.dll
+/Users/juanestebanfigueroa/Desktop/Trimestre 2/Programmation orientée objet II/poo estudio/serie_2_exer/exercis/Exercice_4/obj/Debug/net9.0/Exercice_4.pdb
+/Users/juanestebanfigueroa/Desktop/Trimestre 2/Programmation orientée objet II/poo estudio/serie_2_exer/exercis/Exercice_4/obj/Debug/net9.0/Exercice_4.genruntimeconfig.cache
+/Users/juanestebanfigueroa/Desktop/Trimestre 2/Programmation orientée objet II/poo estudio/serie_2_exer/exercis/Exercice_4/obj/Debug/net9.0/ref/Exercice_4.dll

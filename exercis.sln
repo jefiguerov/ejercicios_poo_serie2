@@ -4,6 +4,12 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "exercis_1", "exercis_1\exer
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EXERCICE_2", "EXERCICE_2\EXERCICE_2.csproj", "{9EF8D636-FF6D-45BE-AE69-5A8C4540DEC1}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Exercice_4", "Exercice_4\Exercice_4.csproj", "{6559CD1A-60C9-49CF-81E4-98D862196515}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Exercice_5", "Exercice_5\Exercice_5.csproj", "{63E30119-8C05-4F81-9F34-ED4FBAF0FF22}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Exercice_6", "Exercice_6\Exercice_6.csproj", "{5526C186-1AD2-4F79-8877-BB7D76BCAE48}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -18,5 +24,17 @@ Global
 		{9EF8D636-FF6D-45BE-AE69-5A8C4540DEC1}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{9EF8D636-FF6D-45BE-AE69-5A8C4540DEC1}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{9EF8D636-FF6D-45BE-AE69-5A8C4540DEC1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6559CD1A-60C9-49CF-81E4-98D862196515}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6559CD1A-60C9-49CF-81E4-98D862196515}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6559CD1A-60C9-49CF-81E4-98D862196515}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6559CD1A-60C9-49CF-81E4-98D862196515}.Release|Any CPU.Build.0 = Release|Any CPU
+		{63E30119-8C05-4F81-9F34-ED4FBAF0FF22}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{63E30119-8C05-4F81-9F34-ED4FBAF0FF22}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{63E30119-8C05-4F81-9F34-ED4FBAF0FF22}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{63E30119-8C05-4F81-9F34-ED4FBAF0FF22}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5526C186-1AD2-4F79-8877-BB7D76BCAE48}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5526C186-1AD2-4F79-8877-BB7D76BCAE48}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5526C186-1AD2-4F79-8877-BB7D76BCAE48}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5526C186-1AD2-4F79-8877-BB7D76BCAE48}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
